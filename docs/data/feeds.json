@@ -27,8 +27,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.618412+00:00",
-      "last_success": "2026-12-06T03:05:51.785842+00:00",
+      "last_fetch": "2026-12-06T13:05:28.356296+00:00",
+      "last_success": "2026-12-06T13:05:29.655807+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -43,8 +43,8 @@
       "verify_ssl": true,
       "etag": "\"a88965db375c15824098230713488605\"",
       "last_modified": "Wed, 18 Sep 2024 03:26:14 GMT",
-      "last_fetch": "2026-12-06T03:05:50.619071+00:00",
-      "last_success": "2026-12-06T03:05:51.764511+00:00",
+      "last_fetch": "2026-12-06T13:05:28.356831+00:00",
+      "last_success": "2026-12-06T13:05:29.649463+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -59,8 +59,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Sat, 28 Nov 2026 17:05:21 GMT",
-      "last_fetch": "2026-12-06T03:05:50.619403+00:00",
-      "last_success": "2026-12-06T03:05:50.977665+00:00",
+      "last_fetch": "2026-12-06T13:05:28.357089+00:00",
+      "last_success": "2026-12-06T13:05:28.542231+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -107,8 +107,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.620011+00:00",
-      "last_success": "2026-12-06T03:05:51.560226+00:00",
+      "last_fetch": "2026-12-06T13:05:28.357554+00:00",
+      "last_success": "2026-12-06T13:05:29.351975+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -155,8 +155,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.622116+00:00",
-      "last_success": "2026-12-06T03:05:51.423978+00:00",
+      "last_fetch": "2026-12-06T13:05:28.357844+00:00",
+      "last_success": "2026-12-06T13:05:28.846640+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -171,8 +171,8 @@
       "verify_ssl": true,
       "etag": "W/\"dde08af965d02c536c1ffd87c5f70206ffb180892ec91f4e5c322d98aafd4f0d\"",
       "last_modified": "Thu, 19 Dec 2024 03:31:54 GMT",
-      "last_fetch": "2026-12-06T03:05:50.625816+00:00",
-      "last_success": "2026-12-06T03:05:50.903878+00:00",
+      "last_fetch": "2026-12-06T13:05:28.359810+00:00",
+      "last_success": "2026-12-06T13:05:28.494813+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -187,8 +187,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.627165+00:00",
-      "last_success": "2026-12-06T03:05:52.266764+00:00",
+      "last_fetch": "2026-12-06T13:05:28.362235+00:00",
+      "last_success": "2026-12-06T13:05:30.109478+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -203,10 +203,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Sun, 06 Dec 2026 00:11:14 GMT",
-      "last_fetch": "2026-12-06T03:05:50.629502+00:00",
+      "last_fetch": "2026-12-06T13:05:28.366541+00:00",
       "last_success": "2026-12-06T03:05:52.475511+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "接続エラー: ConnectTimeout: HTTPConnectionPool(host='jcvisa.info', port=80): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPConnection(host='jcvisa.info', port=80) at 0x78ae9c863210>, 'Connection to jcv"
     },
     {
       "id": "1b231cd1d0ae",
@@ -219,8 +219,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.630731+00:00",
-      "last_success": "2026-12-06T03:05:52.829261+00:00",
+      "last_fetch": "2026-12-06T13:05:28.368140+00:00",
+      "last_success": "2026-12-06T13:05:30.519676+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -235,8 +235,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.631835+00:00",
-      "last_success": "2026-12-06T03:05:51.199846+00:00",
+      "last_fetch": "2026-12-06T13:05:28.369289+00:00",
+      "last_success": "2026-12-06T13:05:29.542568+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -267,8 +267,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.633203+00:00",
-      "last_success": "2026-12-06T03:05:52.113807+00:00",
+      "last_fetch": "2026-12-06T13:05:28.370471+00:00",
+      "last_success": "2026-12-06T13:05:29.937782+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -315,10 +315,10 @@
       "verify_ssl": true,
       "etag": "W/\"7731fb734cb1d896f0c158bfa0d17c30\"",
       "last_modified": "Thu, 30 Apr 2026 10:16:11 GMT",
-      "last_fetch": "2026-12-06T03:05:50.634370+00:00",
+      "last_fetch": "2026-12-06T13:05:28.371653+00:00",
       "last_success": "2026-12-06T03:05:51.618999+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "接続エラー: ConnectTimeout: HTTPSConnectionPool(host='hardrockman.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='hardrockman.com', port=443) at 0x78ae9c881a90>, 'Conn"
     },
     {
       "id": "3ff7774bb7bf",
@@ -331,8 +331,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.904789+00:00",
-      "last_success": "2026-12-06T03:05:51.589843+00:00",
+      "last_fetch": "2026-12-06T13:05:28.495642+00:00",
+      "last_success": "2026-12-06T13:05:29.096581+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -347,8 +347,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:50.977992+00:00",
-      "last_success": "2026-12-06T03:05:53.078715+00:00",
+      "last_fetch": "2026-12-06T13:05:28.542538+00:00",
+      "last_success": "2026-12-06T13:05:31.053310+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -363,8 +363,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:51.200991+00:00",
-      "last_success": "2026-12-06T03:05:52.563935+00:00",
+      "last_fetch": "2026-12-06T13:05:28.847411+00:00",
+      "last_success": "2026-12-06T13:05:30.324839+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -395,8 +395,8 @@
       "verify_ssl": true,
       "etag": "\"67dc63e9faf7249bd4f86b9106862efc\"",
       "last_modified": "Thu, 28 Nov 2024 22:31:44 GMT",
-      "last_fetch": "2026-12-06T03:05:51.425119+00:00",
-      "last_success": "2026-12-06T03:05:52.288063+00:00",
+      "last_fetch": "2026-12-06T13:05:29.097958+00:00",
+      "last_success": "2026-12-06T13:05:30.434343+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -411,8 +411,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:51.572075+00:00",
-      "last_success": "2026-12-06T03:05:52.054253+00:00",
+      "last_fetch": "2026-12-06T13:05:29.353674+00:00",
+      "last_success": "2026-12-06T13:05:29.784027+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -427,8 +427,8 @@
       "verify_ssl": true,
       "etag": "\"31861f4be7d137a4d41d613a5d952fac\"",
       "last_modified": "Sun, 05 Oct 2025 06:06:25 GMT",
-      "last_fetch": "2026-12-06T03:05:51.591696+00:00",
-      "last_success": "2026-12-06T03:05:53.916143+00:00",
+      "last_fetch": "2026-12-06T13:05:29.543711+00:00",
+      "last_success": "2026-12-06T13:05:31.299674+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -443,10 +443,10 @@
       "verify_ssl": true,
       "etag": "W/\"9be5b17e65fca094c38531128d319f2d\"",
       "last_modified": "Tue, 15 Sep 2026 14:18:25 GMT",
-      "last_fetch": "2026-12-06T03:05:51.635499+00:00",
+      "last_fetch": "2026-12-06T13:05:29.656012+00:00",
       "last_success": "2026-12-06T03:05:52.273288+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "接続エラー: ConnectTimeout: HTTPConnectionPool(host='wangantower.com', port=80): Max retries exceeded with url: /?feed=rss2 (Caused by ConnectTimeoutError(<HTTPConnection(host='wangantower.com', port=80) at 0x78ae9c8bd590>, 'Con"
     },
     {
       "id": "91cb306517cd",
@@ -475,10 +475,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:51.769854+00:00",
+      "last_fetch": "2026-12-06T13:05:29.663745+00:00",
       "last_success": "2026-12-06T03:05:52.146459+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "HTTP 403"
     },
     {
       "id": "416ab9ec27e5",
@@ -507,8 +507,8 @@
       "verify_ssl": true,
       "etag": "\"554657410030d6c4d49dd7ef3e57aafd-gzip\"",
       "last_modified": "Mon, 13 Apr 2026 12:00:17 GMT",
-      "last_fetch": "2026-12-06T03:05:51.787414+00:00",
-      "last_success": "2026-12-06T03:05:55.934902+00:00",
+      "last_fetch": "2026-12-06T13:05:29.795498+00:00",
+      "last_success": "2026-12-06T13:05:33.825284+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -523,10 +523,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.060797+00:00",
+      "last_fetch": "2026-12-06T13:05:29.939447+00:00",
       "last_success": "2026-12-06T03:05:52.655650+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "HTTP 403"
     },
     {
       "id": "dd3a8a5b5dc8",
@@ -555,8 +555,8 @@
       "verify_ssl": true,
       "etag": "W/\"01bfce696b49d0cb31e42cfcc370ae99eef04f7038e826e67b70887458e1a4e6\"",
       "last_modified": "Thu, 29 Aug 2024 02:08:53 GMT",
-      "last_fetch": "2026-12-06T03:05:52.115522+00:00",
-      "last_success": "2026-12-06T03:05:52.375071+00:00",
+      "last_fetch": "2026-12-06T13:05:30.127152+00:00",
+      "last_success": "2026-12-06T13:05:30.333610+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -571,8 +571,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.151838+00:00",
-      "last_success": "2026-12-06T03:05:53.438013+00:00",
+      "last_fetch": "2026-12-06T13:05:30.302426+00:00",
+      "last_success": "2026-12-06T13:05:31.570648+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -603,10 +603,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.274226+00:00",
+      "last_fetch": "2026-12-06T13:05:30.331218+00:00",
       "last_success": "2026-12-06T03:05:54.514902+00:00",
-      "error_count": 0,
-      "last_error": null,
+      "error_count": 1,
+      "last_error": "HTTP 429",
       "last_items_count": 50,
       "last_bodies_fetched": 2
     },
@@ -621,8 +621,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.276018+00:00",
-      "last_success": "2026-12-06T03:05:52.791183+00:00",
+      "last_fetch": "2026-12-06T13:05:30.339965+00:00",
+      "last_success": "2026-12-06T13:05:30.896970+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -637,8 +637,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.294177+00:00",
-      "last_success": "2026-12-06T03:05:52.917358+00:00",
+      "last_fetch": "2026-12-06T13:05:30.435226+00:00",
+      "last_success": "2026-12-06T13:05:30.844919+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -721,10 +721,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.381091+00:00",
+      "last_fetch": "2026-12-06T13:05:30.451302+00:00",
       "last_success": "2026-12-06T03:05:52.854688+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "HTTP 403"
     },
     {
       "id": "10db5297d0b1",
@@ -737,8 +737,8 @@
       "verify_ssl": true,
       "etag": "\"644edb96-937a\"",
       "last_modified": "Sun, 30 Apr 2023 21:20:22 GMT",
-      "last_fetch": "2026-12-06T03:05:52.486904+00:00",
-      "last_success": "2026-12-06T03:05:53.380826+00:00",
+      "last_fetch": "2026-12-06T13:05:30.521405+00:00",
+      "last_success": "2026-12-06T13:05:31.395568+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -769,8 +769,8 @@
       "verify_ssl": true,
       "etag": "\"bf7417e25aefa370fcf91d14501ad506\"",
       "last_modified": "Tue, 08 Feb 2022 01:01:58 GMT",
-      "last_fetch": "2026-12-06T03:05:52.570758+00:00",
-      "last_success": "2026-12-06T03:05:54.079955+00:00",
+      "last_fetch": "2026-12-06T13:05:30.846241+00:00",
+      "last_success": "2026-12-06T13:05:32.441232+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -785,8 +785,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.666196+00:00",
-      "last_success": "2026-12-06T03:05:53.536108+00:00",
+      "last_fetch": "2026-12-06T13:05:30.848136+00:00",
+      "last_success": "2026-12-06T13:05:31.417444+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -801,8 +801,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.796613+00:00",
-      "last_success": "2026-12-06T03:05:53.329201+00:00",
+      "last_fetch": "2026-12-06T13:05:30.897170+00:00",
+      "last_success": "2026-12-06T13:05:31.440728+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -817,10 +817,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.846958+00:00",
+      "last_fetch": "2026-12-06T13:05:31.055883+00:00",
       "last_success": "2026-12-06T03:05:53.109725+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "HTTP 403"
     },
     {
       "id": "bbae8955bc3a",
@@ -849,10 +849,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:52.855125+00:00",
+      "last_fetch": "2026-12-06T13:05:31.236527+00:00",
       "last_success": "2026-12-06T03:05:53.283882+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "HTTP 403"
     },
     {
       "id": "a60be3fa4db5",
@@ -865,8 +865,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Mon, 30 Nov 2026 13:09:50 GMT",
-      "last_fetch": "2026-12-06T03:05:52.918771+00:00",
-      "last_success": "2026-12-06T03:05:53.310568+00:00",
+      "last_fetch": "2026-12-06T13:05:31.300474+00:00",
+      "last_success": "2026-12-06T13:05:31.760766+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -897,8 +897,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:53.081751+00:00",
-      "last_success": "2026-12-06T03:05:54.788694+00:00",
+      "last_fetch": "2026-12-06T13:05:31.381449+00:00",
+      "last_success": "2026-12-06T13:05:32.877008+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -913,8 +913,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Mon, 23 Nov 2026 03:44:30 GMT",
-      "last_fetch": "2026-12-06T03:05:53.110048+00:00",
-      "last_success": "2026-12-06T03:05:53.544787+00:00",
+      "last_fetch": "2026-12-06T13:05:31.405930+00:00",
+      "last_success": "2026-12-06T13:05:31.799724+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -929,8 +929,8 @@
       "verify_ssl": true,
       "etag": "W/\"ae1c1b112fdf58128ea3223251b14fca89d24198c1efaf7b955adcf6203b66de\"",
       "last_modified": "Mon, 09 Nov 2026 20:03:35 GMT",
-      "last_fetch": "2026-12-06T03:05:53.284336+00:00",
-      "last_success": "2026-12-06T03:05:54.873374+00:00",
+      "last_fetch": "2026-12-06T13:05:31.418447+00:00",
+      "last_success": "2026-12-06T13:05:31.658235+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -945,8 +945,8 @@
       "verify_ssl": true,
       "etag": "W/\"b295de9a5d37ad89eb7dd996711bfe9f2345d21031e2f20433a9b677dd0deb3a\"",
       "last_modified": "Mon, 02 Sep 2024 10:04:46 GMT",
-      "last_fetch": "2026-12-06T03:05:53.311163+00:00",
-      "last_success": "2026-12-06T03:05:53.572730+00:00",
+      "last_fetch": "2026-12-06T13:05:31.440983+00:00",
+      "last_success": "2026-12-06T13:05:31.560541+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -961,8 +961,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:53.329569+00:00",
-      "last_success": "2026-12-06T03:05:54.150831+00:00",
+      "last_fetch": "2026-12-06T13:05:31.565784+00:00",
+      "last_success": "2026-12-06T13:05:32.507194+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1009,8 +1009,8 @@
       "verify_ssl": true,
       "etag": "W/\"dfe849d4ddc397e2f66506365931969280a336be651122296f37929d93b1ebfe\"",
       "last_modified": "Mon, 07 Oct 2024 03:27:58 GMT",
-      "last_fetch": "2026-12-06T03:05:53.386170+00:00",
-      "last_success": "2026-12-06T03:05:53.747450+00:00",
+      "last_fetch": "2026-12-06T13:05:31.573424+00:00",
+      "last_success": "2026-12-06T13:05:31.681997+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1025,8 +1025,8 @@
       "verify_ssl": true,
       "etag": "W/\"eda1f7d8347deed54c30c65127a44fa5b26aada5625c79bb5b39390fbebf67d8\"",
       "last_modified": "Mon, 02 Sep 2024 00:01:35 GMT",
-      "last_fetch": "2026-12-06T03:05:53.452482+00:00",
-      "last_success": "2026-12-06T03:05:53.749099+00:00",
+      "last_fetch": "2026-12-06T13:05:31.605129+00:00",
+      "last_success": "2026-12-06T13:05:31.823436+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1041,8 +1041,8 @@
       "verify_ssl": true,
       "etag": "W/\"04c7ea259ce30754b5617e8132684a5a3a541dcfef4ce84e38629eb01cfb938a\"",
       "last_modified": "Thu, 29 Aug 2024 20:47:20 GMT",
-      "last_fetch": "2026-12-06T03:05:53.545088+00:00",
-      "last_success": "2026-12-06T03:05:53.747011+00:00",
+      "last_fetch": "2026-12-06T13:05:31.663425+00:00",
+      "last_success": "2026-12-06T13:05:31.813310+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1089,8 +1089,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:53.546840+00:00",
-      "last_success": "2026-12-06T03:05:53.923196+00:00",
+      "last_fetch": "2026-12-06T13:05:31.687195+00:00",
+      "last_success": "2026-12-06T13:05:32.077082+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1121,8 +1121,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:53.572920+00:00",
-      "last_success": "2026-12-06T03:05:54.881134+00:00",
+      "last_fetch": "2026-12-06T13:05:31.761212+00:00",
+      "last_success": "2026-12-06T13:05:33.229099+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1201,8 +1201,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Thu, 22 Oct 2026 02:11:27 GMT",
-      "last_fetch": "2026-12-06T03:05:53.747704+00:00",
-      "last_success": "2026-12-06T03:05:54.160632+00:00",
+      "last_fetch": "2026-12-06T13:05:31.800193+00:00",
+      "last_success": "2026-12-06T13:05:32.187924+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1217,8 +1217,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:53.749349+00:00",
-      "last_success": "2026-12-06T03:05:54.672050+00:00",
+      "last_fetch": "2026-12-06T13:05:31.813427+00:00",
+      "last_success": "2026-12-06T13:05:32.625049+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1233,8 +1233,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:53.750544+00:00",
-      "last_success": "2026-12-06T03:05:55.131577+00:00",
+      "last_fetch": "2026-12-06T13:05:31.823564+00:00",
+      "last_success": "2026-12-06T13:05:33.316948+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1265,10 +1265,10 @@
       "verify_ssl": true,
       "etag": "W/\"8bb622866012fccbf1c98a1de2b9b040\"",
       "last_modified": "Sat, 05 Dec 2026 08:34:49 GMT",
-      "last_fetch": "2026-12-06T03:05:53.917196+00:00",
+      "last_fetch": "2026-12-06T13:05:32.077324+00:00",
       "last_success": "2026-12-06T03:05:55.602711+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "接続エラー: ConnectTimeout: HTTPConnectionPool(host='yusn.net', port=80): Max retries exceeded with url: /feed/atom (Caused by ConnectTimeoutError(<HTTPConnection(host='yusn.net', port=80) at 0x78ae9c862ad0>, 'Connection to yusn"
     },
     {
       "id": "91d7cb290815",
@@ -1281,8 +1281,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:53.923540+00:00",
-      "last_success": "2026-12-06T03:05:54.754911+00:00",
+      "last_fetch": "2026-12-06T13:05:32.188247+00:00",
+      "last_success": "2026-12-06T13:05:33.339875+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1297,8 +1297,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:54.080853+00:00",
-      "last_success": "2026-12-06T03:05:54.897165+00:00",
+      "last_fetch": "2026-12-06T13:05:32.442023+00:00",
+      "last_success": "2026-12-06T13:05:33.834766+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1312,9 +1312,9 @@
       "active": true,
       "verify_ssl": true,
       "etag": null,
-      "last_modified": "Sun, 22 Nov 2026 00:28:27 GMT",
-      "last_fetch": "2026-12-06T03:05:54.151805+00:00",
-      "last_success": "2026-12-06T03:05:54.358895+00:00",
+      "last_modified": "Sun, 6 Dec 2026 12:13:00 GMT",
+      "last_fetch": "2026-12-06T13:05:32.507471+00:00",
+      "last_success": "2026-12-06T13:05:32.724821+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1329,8 +1329,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Thu, 1 Jan 1970 00:00:00 GMT",
-      "last_fetch": "2026-12-06T03:05:54.161080+00:00",
-      "last_success": "2026-12-06T03:05:55.142662+00:00",
+      "last_fetch": "2026-12-06T13:05:32.625483+00:00",
+      "last_success": "2026-12-06T13:05:33.082734+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1345,8 +1345,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:54.359224+00:00",
-      "last_success": "2026-12-06T03:05:55.184601+00:00",
+      "last_fetch": "2026-12-06T13:05:32.730199+00:00",
+      "last_success": "2026-12-06T13:05:33.445281+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1393,8 +1393,8 @@
       "verify_ssl": true,
       "etag": "W/\"a24b51a6401f3fbe7ed107d2fbf187d7cd00287691081b225b9ab5f8318b6d67\"",
       "last_modified": "Fri, 27 Nov 2026 12:35:00 GMT",
-      "last_fetch": "2026-12-06T03:05:54.677699+00:00",
-      "last_success": "2026-12-06T03:05:54.766804+00:00",
+      "last_fetch": "2026-12-06T13:05:32.879278+00:00",
+      "last_success": "2026-12-06T13:05:32.979119+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1425,8 +1425,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:54.767062+00:00",
-      "last_success": "2026-12-06T03:05:55.678614+00:00",
+      "last_fetch": "2026-12-06T13:05:32.984309+00:00",
+      "last_success": "2026-12-06T13:05:34.018091+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1473,8 +1473,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:54.789053+00:00",
-      "last_success": "2026-12-06T03:05:56.271958+00:00",
+      "last_fetch": "2026-12-06T13:05:33.083457+00:00",
+      "last_success": "2026-12-06T13:05:34.950415+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1505,8 +1505,8 @@
       "verify_ssl": true,
       "etag": "W/\"df91b4ad349281004e90c2bd8d314eb045bc6033fc6c0b62bd56f8a7b51cb4e1\"",
       "last_modified": "Mon, 16 Sep 2024 04:59:20 GMT",
-      "last_fetch": "2026-12-06T03:05:54.819742+00:00",
-      "last_success": "2026-12-06T03:05:55.015651+00:00",
+      "last_fetch": "2026-12-06T13:05:33.236763+00:00",
+      "last_success": "2026-12-06T13:05:33.318583+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1521,8 +1521,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:54.873660+00:00",
-      "last_success": "2026-12-06T03:05:55.394434+00:00",
+      "last_fetch": "2026-12-06T13:05:33.319099+00:00",
+      "last_success": "2026-12-06T13:05:33.977172+00:00",
       "error_count": 0,
       "last_error": null,
       "last_items_count": 218,
@@ -1539,10 +1539,10 @@
       "verify_ssl": true,
       "etag": "W/\"2f22feb62c189a146cece667110b7d86\"",
       "last_modified": "Fri, 06 Nov 2026 12:56:11 GMT",
-      "last_fetch": "2026-12-06T03:05:54.893780+00:00",
+      "last_fetch": "2026-12-06T13:05:33.320145+00:00",
       "last_success": "2026-12-06T03:05:55.660985+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "接続エラー: ConnectTimeout: HTTPSConnectionPool(host='triumphmind.com', port=443): Max retries exceeded with url: /cfa/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='triumphmind.com', port=443) at 0x78ae9c8df2d0>, '"
     },
     {
       "id": "d2c911883515",
@@ -1555,8 +1555,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:54.899646+00:00",
-      "last_success": "2026-12-06T03:05:55.578002+00:00",
+      "last_fetch": "2026-12-06T13:05:33.341726+00:00",
+      "last_success": "2026-12-06T13:05:34.111513+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1587,8 +1587,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.015850+00:00",
-      "last_success": "2026-12-06T03:05:56.383680+00:00",
+      "last_fetch": "2026-12-06T13:05:33.446800+00:00",
+      "last_success": "2026-12-06T13:05:35.089626+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1619,8 +1619,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.144097+00:00",
-      "last_success": "2026-12-06T03:05:55.400551+00:00",
+      "last_fetch": "2026-12-06T13:05:33.835808+00:00",
+      "last_success": "2026-12-06T13:05:34.154835+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1667,8 +1667,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.144778+00:00",
-      "last_success": "2026-12-06T03:05:56.806304+00:00",
+      "last_fetch": "2026-12-06T13:05:33.838191+00:00",
+      "last_success": "2026-12-06T13:05:35.743758+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1683,8 +1683,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.186683+00:00",
-      "last_success": "2026-12-06T03:05:56.033450+00:00",
+      "last_fetch": "2026-12-06T13:05:33.979929+00:00",
+      "last_success": "2026-12-06T13:05:35.101305+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1731,8 +1731,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.397437+00:00",
-      "last_success": "2026-12-06T03:05:57.106532+00:00",
+      "last_fetch": "2026-12-06T13:05:34.018415+00:00",
+      "last_success": "2026-12-06T13:05:36.019508+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1747,8 +1747,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.403443+00:00",
-      "last_success": "2026-12-06T03:05:56.075157+00:00",
+      "last_fetch": "2026-12-06T13:05:34.113930+00:00",
+      "last_success": "2026-12-06T13:05:34.787735+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1763,8 +1763,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.578344+00:00",
-      "last_success": "2026-12-06T03:05:56.678343+00:00",
+      "last_fetch": "2026-12-06T13:05:34.156018+00:00",
+      "last_success": "2026-12-06T13:05:35.464959+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1779,8 +1779,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.603735+00:00",
-      "last_success": "2026-12-06T03:05:56.364326+00:00",
+      "last_fetch": "2026-12-06T13:05:34.789265+00:00",
+      "last_success": "2026-12-06T13:05:35.475681+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1795,8 +1795,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-06T03:05:55.667089+00:00",
-      "last_success": "2026-12-06T03:05:55.974292+00:00",
+      "last_fetch": "2026-12-06T13:05:34.952538+00:00",
+      "last_success": "2026-12-06T13:05:35.482879+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1811,10 +1811,10 @@
       "verify_ssl": true,
       "etag": "W/\"03bbdda84e95c19c0bc56cd5de0c49eb\"",
       "last_modified": "Sun, 06 Dec 2026 02:44:31 GMT",
-      "last_fetch": "2026-12-06T03:05:55.679029+00:00",
+      "last_fetch": "2026-12-06T13:05:35.102318+00:00",
       "last_success": "2026-12-06T03:05:57.082836+00:00",
-      "error_count": 0,
-      "last_error": null
+      "error_count": 1,
+      "last_error": "接続エラー: ConnectTimeout: HTTPConnectionPool(host='saferich.biz', port=80): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPConnection(host='saferich.biz', port=80) at 0x78ae987222d0>, 'Connection to "
     }
   ],
   "categories": [

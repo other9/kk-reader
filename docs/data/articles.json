@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "adfd9874560780b8",
+      "feed_id": "45aec1225a8d",
+      "feed_title": "シンガポール＆中国IT情報局",
+      "category": "ブログ",
+      "title": "テンセントWorkBuddyにQwen4-Max搭載、TSMCは車載支援を表明",
+      "url": "https://jcvisa.info/tencent-workbuddy-qwen-tsmc-news/",
+      "published": "2026-12-19T12:05:50+00:00",
+      "fetched": "2026-12-19T16:49:07.276270+00:00",
+      "summary": "テンセントのWorkBuddyがアリババのQwen4-Maxを搭載し、テラマスターのNAS新色、TSMCの車載チップ支援、中国数聯の国家級物流データ基盤という12月19日発表の中国IT動向4件をまとめた。",
+      "content_html": "テンセントのWorkBuddyがアリババのQwen4-Maxを搭載し、テラマスターのNAS新色、TSMCの車載チップ支援、中国数聯の国家級物流データ基盤という12月19日発表の中国IT動向4件をまとめた。",
+      "author": "Hisahide Ninagawa",
+      "source_type": "rss"
+    },
+    {
       "id": "eef3badd3fd10b31",
       "feed_id": "afcacd030504",
       "feed_title": "A Successful Failure",
@@ -6679,48 +6693,6 @@
       "source_type": "rss"
     },
     {
-      "id": "de95c74609edf653",
-      "feed_id": "f8c882c05df3",
-      "feed_title": "himaginary’s diary",
-      "category": "金融・経済・投資",
-      "title": "ラストワンマイル配送と海外援助の今後",
-      "url": "https://himaginary.hatenablog.com/entry/20261119/Last-Mile_Delivery_and_the_Future_of_Foreign_Aid",
-      "published": "2026-11-19T14:59:00+00:00",
-      "fetched": "2026-11-20T01:43:53.503697+00:00",
-      "summary": "というNBER論文が 上がっている （ ungated版へのリンクがある著者の一人のページ ）。原題は「Last-Mile Delivery and the Future of Foreign Aid」で、著者はErika Deserranno（ボッコーニ大）、Andrea Guariso（ミラノ・ビコッカ大）、Nancy Qian（ノースウエスタン大）。 以下はその要旨。 Foreign aid seeks to provide basic services, such as health care and education, to poor and…",
-      "content_html": "<p>というNBER論文が<a href=\"https://www.nber.org/papers/w36012\">&#x4e0a;&#x304c;&#x3063;&#x3066;&#x3044;&#x308b;</a>（<a href=\"https://www.andreaguariso.net/publications\">ungated&#x7248;&#x3078;&#x306e;&#x30ea;&#x30f3;&#x30af;&#x304c;&#x3042;&#x308b;&#x8457;&#x8005;&#x306e;&#x4e00;&#x4eba;&#x306e;&#x30da;&#x30fc;&#x30b8;</a>）。原題は「Last-Mile Delivery and the Future of Foreign Aid」で、著者はErika Deserranno（ボッコーニ大）、Andrea Guariso（ミラノ・ビコッカ大）、Nancy Qian（ノースウエスタン大）。<br />\n以下はその要旨。</p>\n\n    <blockquote>\n        <p>Foreign aid seeks to provide basic services, such as health care and education, to poor and vulnerable populations. Its effectiveness depends on last-mile delivery: whether those services reach the people who need them. This article reviews evidence on two key aspects of last-mile delivery. The first concerns the growing role of non-state providers, especially NGOs, and its implications for the state’s capacity to deliver services and coordinate across providers. The second concerns the selection, motivation, and management of frontline workers who provide the services directly to beneficiaries. We argue that decisions about aid allocation and withdrawal should account for the need to preserve last-mile delivery capacity, which takes time and resources to build but can quickly erode.<br />\n（拙訳）<br />\n海外援助は、医療や教育のようなベーシックサービスを、貧しい人や弱い人に提供しようとする。その効果は、ラストワンマイルの配送、即ち必要としている人にそれらのサービスが届くか、次第である。本稿は、ラストワンマイル配送の2つの主要な側面に関する実証結果を概観する。第一は、国以外の提供者、とりわけNGOの増大する役割と、それが国のサービス提供能力と提供者間を調整する能力にとって持つ意味合いに関するものである。第二は、受益者に直接サービスを提供する現場の労働者の選択、動機、および管理に関するものである。援助の配分と撤退に関する決定は、構築に時間と資源を要するが急速に崩壊し得るラストワンマイル配送能力を保持する必要性を考慮すべきである、と我々は論じる。</p>\n\n    </blockquote>",
-      "author": "himaginary",
-      "source_type": "rss"
-    },
-    {
-      "id": "dda71c1cd13da32f",
-      "feed_id": "45aec1225a8d",
-      "feed_title": "シンガポール＆中国IT情報局",
-      "category": "ブログ",
-      "title": "アリババとレノボがAIで最高業績、ロボット基盤と端末チップも前進",
-      "url": "https://jcvisa.info/alibaba-lenovo-ai-earnings-robotics-chips/",
-      "published": "2026-11-19T12:12:38+00:00",
-      "fetched": "2026-11-19T18:56:32.230913+00:00",
-      "summary": "夕方になっても中国のテック各社の動きは止まりませんでした。アリババとレノボがそろってAIを追い風に過去最高水準の決算を打ち出し、自動運転チップの黒芝麻智能はロボット分野へ大きく踏み込み、半導体設計の安謀科技は小さな端末向 […]",
-      "content_html": "夕方になっても中国のテック各社の動きは止まりませんでした。アリババとレノボがそろってAIを追い風に過去最高水準の決算を打ち出し、自動運転チップの黒芝麻智能はロボット分野へ大きく踏み込み、半導体設計の安謀科技は小さな端末向 [&#8230;]",
-      "author": "Hisahide Ninagawa",
-      "source_type": "rss"
-    },
-    {
-      "id": "d63d05443b6b6664",
-      "feed_id": "45aec1225a8d",
-      "feed_title": "シンガポール＆中国IT情報局",
-      "category": "ブログ",
-      "title": "ファーウェイMate X8予告とAI大型調達目白押し",
-      "url": "https://jcvisa.info/huawei-mate-x8-ai-funding-news/",
-      "published": "2026-11-19T11:47:40+00:00",
-      "fetched": "2026-11-19T18:56:32.230935+00:00",
-      "summary": "中国のテック業界は今日も話題が盛りだくさんでした。ファーウェイの新しい折りたたみスマホの予告に、バイトダンスのリアルタイムAIの新モデル、AIスタートアップへの大型出資、そしてテンセントの決算まで。気になった5つのニュー […]",
-      "content_html": "中国のテック業界は今日も話題が盛りだくさんでした。ファーウェイの新しい折りたたみスマホの予告に、バイトダンスのリアルタイムAIの新モデル、AIスタートアップへの大型出資、そしてテンセントの決算まで。気になった5つのニュー [&#8230;]",
-      "author": "Hisahide Ninagawa",
-      "source_type": "rss"
-    },
-    {
       "id": "277c5afc7311872c",
       "feed_id": "9d6a8f89fa83",
       "feed_title": "健美家 コラム&ニュース",
@@ -6763,10 +6735,10 @@
       "source_type": "rss"
     }
   ],
-  "last_updated": "2026-12-19T11:44:53.441616+00:00",
+  "last_updated": "2026-12-19T16:49:12.111080+00:00",
   "stats": {
-    "total": 483,
-    "fetched_just_now": 877,
+    "total": 481,
+    "fetched_just_now": 894,
     "feeds_success": 70,
     "feeds_failed": 1
   }

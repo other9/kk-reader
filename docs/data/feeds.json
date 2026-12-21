@@ -27,10 +27,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.326419+00:00",
-      "last_success": "2026-12-20T19:52:39.877852+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.190604+00:00",
+      "last_success": "2026-12-21T04:54:39.519099+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "c609cb3e60ed",
@@ -43,8 +43,8 @@
       "verify_ssl": true,
       "etag": "\"a88965db375c15824098230713488605\"",
       "last_modified": "Wed, 18 Sep 2024 03:26:14 GMT",
-      "last_fetch": "2026-12-20T23:14:40.326795+00:00",
-      "last_success": "2026-12-20T23:14:41.352505+00:00",
+      "last_fetch": "2026-12-21T04:54:38.191226+00:00",
+      "last_success": "2026-12-21T04:54:39.220132+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -59,8 +59,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Mon, 14 Dec 2026 16:34:38 GMT",
-      "last_fetch": "2026-12-20T23:14:40.327126+00:00",
-      "last_success": "2026-12-20T23:14:40.439113+00:00",
+      "last_fetch": "2026-12-21T04:54:38.191791+00:00",
+      "last_success": "2026-12-21T04:54:38.587985+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -107,10 +107,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.328493+00:00",
-      "last_success": "2026-12-20T19:52:39.637679+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.192308+00:00",
+      "last_success": "2026-12-21T04:54:39.244224+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "6d966ed76a48",
@@ -155,8 +155,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.330863+00:00",
-      "last_success": "2026-12-20T23:14:40.638483+00:00",
+      "last_fetch": "2026-12-21T04:54:38.195361+00:00",
+      "last_success": "2026-12-21T04:54:38.465744+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -171,8 +171,8 @@
       "verify_ssl": true,
       "etag": "W/\"dde08af965d02c536c1ffd87c5f70206ffb180892ec91f4e5c322d98aafd4f0d\"",
       "last_modified": "Thu, 19 Dec 2024 03:31:54 GMT",
-      "last_fetch": "2026-12-20T23:14:40.331678+00:00",
-      "last_success": "2026-12-20T23:14:40.460701+00:00",
+      "last_fetch": "2026-12-21T04:54:38.200906+00:00",
+      "last_success": "2026-12-21T04:54:38.354220+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -187,10 +187,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.332628+00:00",
-      "last_success": "2026-12-20T19:52:40.266124+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.201354+00:00",
+      "last_success": "2026-12-21T04:54:40.389687+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "45aec1225a8d",
@@ -203,8 +203,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Sun, 20 Dec 2026 12:14:30 GMT",
-      "last_fetch": "2026-12-20T23:14:40.333398+00:00",
-      "last_success": "2026-12-20T23:14:42.128396+00:00",
+      "last_fetch": "2026-12-21T04:54:38.203583+00:00",
+      "last_success": "2026-12-21T04:54:39.816093+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -219,10 +219,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.334263+00:00",
-      "last_success": "2026-12-20T19:52:40.190335+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.205461+00:00",
+      "last_success": "2026-12-21T04:54:40.495208+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "77d8ce29c360",
@@ -235,8 +235,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.335111+00:00",
-      "last_success": "2026-12-20T23:14:40.609688+00:00",
+      "last_fetch": "2026-12-21T04:54:38.206599+00:00",
+      "last_success": "2026-12-21T04:54:38.811333+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -267,10 +267,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.335934+00:00",
-      "last_success": "2026-12-20T19:52:39.946858+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.208451+00:00",
+      "last_success": "2026-12-21T04:54:39.776423+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "6e42f153888a",
@@ -315,8 +315,8 @@
       "verify_ssl": true,
       "etag": "W/\"7731fb734cb1d896f0c158bfa0d17c30\"",
       "last_modified": "Thu, 30 Apr 2026 10:16:11 GMT",
-      "last_fetch": "2026-12-20T23:14:40.336281+00:00",
-      "last_success": "2026-12-20T23:14:41.377953+00:00",
+      "last_fetch": "2026-12-21T04:54:38.209599+00:00",
+      "last_success": "2026-12-21T04:54:39.728498+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -331,10 +331,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.439316+00:00",
-      "last_success": "2026-12-20T19:52:39.449180+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.355215+00:00",
+      "last_success": "2026-12-21T04:54:39.013194+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "bc446ef2651b",
@@ -347,10 +347,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.461271+00:00",
-      "last_success": "2026-12-20T19:52:41.006621+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.466871+00:00",
+      "last_success": "2026-12-21T04:54:40.688908+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "16e4eb72c7e9",
@@ -363,10 +363,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.610447+00:00",
-      "last_success": "2026-12-20T19:52:40.507289+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:38.588500+00:00",
+      "last_success": "2026-12-21T04:54:40.041807+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "ed214aeea01d",
@@ -395,8 +395,8 @@
       "verify_ssl": true,
       "etag": "\"67dc63e9faf7249bd4f86b9106862efc\"",
       "last_modified": "Thu, 28 Nov 2024 22:31:44 GMT",
-      "last_fetch": "2026-12-20T23:14:40.639653+00:00",
-      "last_success": "2026-12-20T23:14:41.482474+00:00",
+      "last_fetch": "2026-12-21T04:54:38.812736+00:00",
+      "last_success": "2026-12-21T04:54:39.705192+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -411,8 +411,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.796288+00:00",
-      "last_success": "2026-12-20T23:14:41.007835+00:00",
+      "last_fetch": "2026-12-21T04:54:39.014557+00:00",
+      "last_success": "2026-12-21T04:54:39.282088+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -427,8 +427,8 @@
       "verify_ssl": true,
       "etag": "\"31861f4be7d137a4d41d613a5d952fac\"",
       "last_modified": "Sun, 05 Oct 2025 06:06:25 GMT",
-      "last_fetch": "2026-12-20T23:14:40.798934+00:00",
-      "last_success": "2026-12-20T23:14:42.119523+00:00",
+      "last_fetch": "2026-12-21T04:54:39.225552+00:00",
+      "last_success": "2026-12-21T04:54:40.954706+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -443,8 +443,8 @@
       "verify_ssl": true,
       "etag": "W/\"9be5b17e65fca094c38531128d319f2d\"",
       "last_modified": "Tue, 15 Sep 2026 14:18:25 GMT",
-      "last_fetch": "2026-12-20T23:14:40.806576+00:00",
-      "last_success": "2026-12-20T23:14:41.492348+00:00",
+      "last_fetch": "2026-12-21T04:54:39.245460+00:00",
+      "last_success": "2026-12-21T04:54:39.899856+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -475,8 +475,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.809439+00:00",
-      "last_success": "2026-12-20T23:14:41.018935+00:00",
+      "last_fetch": "2026-12-21T04:54:39.296933+00:00",
+      "last_success": "2026-12-21T04:54:39.666819+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -507,8 +507,8 @@
       "verify_ssl": true,
       "etag": "\"554657410030d6c4d49dd7ef3e57aafd-gzip\"",
       "last_modified": "Mon, 13 Apr 2026 12:00:17 GMT",
-      "last_fetch": "2026-12-20T23:14:40.827859+00:00",
-      "last_success": "2026-12-20T23:14:43.846906+00:00",
+      "last_fetch": "2026-12-21T04:54:39.536982+00:00",
+      "last_success": "2026-12-21T04:54:43.804062+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -523,8 +523,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.832618+00:00",
-      "last_success": "2026-12-20T23:14:41.156144+00:00",
+      "last_fetch": "2026-12-21T04:54:39.667082+00:00",
+      "last_success": "2026-12-21T04:54:40.259616+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -555,8 +555,8 @@
       "verify_ssl": true,
       "etag": "W/\"01bfce696b49d0cb31e42cfcc370ae99eef04f7038e826e67b70887458e1a4e6\"",
       "last_modified": "Thu, 29 Aug 2024 02:08:53 GMT",
-      "last_fetch": "2026-12-20T23:14:40.920354+00:00",
-      "last_success": "2026-12-20T23:14:41.164860+00:00",
+      "last_fetch": "2026-12-21T04:54:39.706104+00:00",
+      "last_success": "2026-12-21T04:54:39.849582+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -571,10 +571,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:40.939896+00:00",
-      "last_success": "2026-12-20T19:52:41.298373+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:39.729457+00:00",
+      "last_success": "2026-12-21T04:54:41.099379+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "b10565cef2ad",
@@ -603,12 +603,12 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.008616+00:00",
-      "last_success": "2026-12-20T23:14:42.355934+00:00",
+      "last_fetch": "2026-12-21T04:54:39.787797+00:00",
+      "last_success": "2026-12-21T04:54:41.818882+00:00",
       "error_count": 0,
       "last_error": null,
       "last_items_count": 50,
-      "last_bodies_fetched": 2
+      "last_bodies_fetched": 1
     },
     {
       "id": "628522670f33",
@@ -621,8 +621,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.019182+00:00",
-      "last_success": "2026-12-20T23:14:41.372815+00:00",
+      "last_fetch": "2026-12-21T04:54:39.827347+00:00",
+      "last_success": "2026-12-21T04:54:40.503064+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -637,8 +637,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.156324+00:00",
-      "last_success": "2026-12-20T23:14:41.422300+00:00",
+      "last_fetch": "2026-12-21T04:54:39.855591+00:00",
+      "last_success": "2026-12-21T04:54:40.462334+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -721,8 +721,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.165435+00:00",
-      "last_success": "2026-12-20T23:14:41.464280+00:00",
+      "last_fetch": "2026-12-21T04:54:39.900215+00:00",
+      "last_success": "2026-12-21T04:54:40.534450+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -737,8 +737,8 @@
       "verify_ssl": true,
       "etag": "\"644edb96-937a\"",
       "last_modified": "Sun, 30 Apr 2023 21:20:22 GMT",
-      "last_fetch": "2026-12-20T23:14:41.352615+00:00",
-      "last_success": "2026-12-20T23:14:42.100962+00:00",
+      "last_fetch": "2026-12-21T04:54:40.058946+00:00",
+      "last_success": "2026-12-21T04:54:40.980665+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -769,8 +769,8 @@
       "verify_ssl": true,
       "etag": "\"bf7417e25aefa370fcf91d14501ad506\"",
       "last_modified": "Tue, 08 Feb 2022 01:01:58 GMT",
-      "last_fetch": "2026-12-20T23:14:41.372947+00:00",
-      "last_success": "2026-12-20T23:14:42.883386+00:00",
+      "last_fetch": "2026-12-21T04:54:40.265071+00:00",
+      "last_success": "2026-12-21T04:54:42.049951+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -785,8 +785,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.378568+00:00",
-      "last_success": "2026-12-20T23:14:41.692242+00:00",
+      "last_fetch": "2026-12-21T04:54:40.469964+00:00",
+      "last_success": "2026-12-21T04:54:41.048855+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -801,8 +801,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.424334+00:00",
-      "last_success": "2026-12-20T23:14:42.519267+00:00",
+      "last_fetch": "2026-12-21T04:54:40.478824+00:00",
+      "last_success": "2026-12-21T04:54:41.967134+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -817,8 +817,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.425680+00:00",
-      "last_success": "2026-12-20T23:14:41.619223+00:00",
+      "last_fetch": "2026-12-21T04:54:40.513848+00:00",
+      "last_success": "2026-12-21T04:54:40.904252+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -849,8 +849,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.464418+00:00",
-      "last_success": "2026-12-20T23:14:41.701741+00:00",
+      "last_fetch": "2026-12-21T04:54:40.516546+00:00",
+      "last_success": "2026-12-21T04:54:41.053270+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -865,8 +865,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Sun, 13 Dec 2026 07:33:54 GMT",
-      "last_fetch": "2026-12-20T23:14:41.483033+00:00",
-      "last_success": "2026-12-20T23:14:41.771699+00:00",
+      "last_fetch": "2026-12-21T04:54:40.535825+00:00",
+      "last_success": "2026-12-21T04:54:40.893099+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -897,10 +897,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.492477+00:00",
-      "last_success": "2026-12-20T19:52:42.343229+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:40.692261+00:00",
+      "last_success": "2026-12-21T04:54:42.319572+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "fe4322ac0f94",
@@ -913,8 +913,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Wed, 16 Dec 2026 15:41:02 GMT",
-      "last_fetch": "2026-12-20T23:14:41.619359+00:00",
-      "last_success": "2026-12-20T23:14:41.799842+00:00",
+      "last_fetch": "2026-12-21T04:54:40.893737+00:00",
+      "last_success": "2026-12-21T04:54:41.119924+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -929,8 +929,8 @@
       "verify_ssl": true,
       "etag": "W/\"ae1c1b112fdf58128ea3223251b14fca89d24198c1efaf7b955adcf6203b66de\"",
       "last_modified": "Mon, 09 Nov 2026 20:03:35 GMT",
-      "last_fetch": "2026-12-20T23:14:41.693321+00:00",
-      "last_success": "2026-12-20T23:14:41.869520+00:00",
+      "last_fetch": "2026-12-21T04:54:40.904470+00:00",
+      "last_success": "2026-12-21T04:54:41.122758+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -945,8 +945,8 @@
       "verify_ssl": true,
       "etag": "W/\"b295de9a5d37ad89eb7dd996711bfe9f2345d21031e2f20433a9b677dd0deb3a\"",
       "last_modified": "Mon, 02 Sep 2024 10:04:46 GMT",
-      "last_fetch": "2026-12-20T23:14:41.702010+00:00",
-      "last_success": "2026-12-20T23:14:41.783903+00:00",
+      "last_fetch": "2026-12-21T04:54:40.965840+00:00",
+      "last_success": "2026-12-21T04:54:41.089478+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -961,8 +961,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.772029+00:00",
-      "last_success": "2026-12-20T23:14:42.508151+00:00",
+      "last_fetch": "2026-12-21T04:54:40.999672+00:00",
+      "last_success": "2026-12-21T04:54:41.806358+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1009,8 +1009,8 @@
       "verify_ssl": true,
       "etag": "W/\"dfe849d4ddc397e2f66506365931969280a336be651122296f37929d93b1ebfe\"",
       "last_modified": "Mon, 07 Oct 2024 03:27:58 GMT",
-      "last_fetch": "2026-12-20T23:14:41.797323+00:00",
-      "last_success": "2026-12-20T23:14:41.837470+00:00",
+      "last_fetch": "2026-12-21T04:54:41.053739+00:00",
+      "last_success": "2026-12-21T04:54:41.146886+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1025,8 +1025,8 @@
       "verify_ssl": true,
       "etag": "W/\"eda1f7d8347deed54c30c65127a44fa5b26aada5625c79bb5b39390fbebf67d8\"",
       "last_modified": "Mon, 02 Sep 2024 00:01:35 GMT",
-      "last_fetch": "2026-12-20T23:14:41.800213+00:00",
-      "last_success": "2026-12-20T23:14:41.854947+00:00",
+      "last_fetch": "2026-12-21T04:54:41.055798+00:00",
+      "last_success": "2026-12-21T04:54:41.184273+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1041,8 +1041,8 @@
       "verify_ssl": true,
       "etag": "W/\"04c7ea259ce30754b5617e8132684a5a3a541dcfef4ce84e38629eb01cfb938a\"",
       "last_modified": "Thu, 29 Aug 2024 20:47:20 GMT",
-      "last_fetch": "2026-12-20T23:14:41.837565+00:00",
-      "last_success": "2026-12-20T23:14:41.892644+00:00",
+      "last_fetch": "2026-12-21T04:54:41.094711+00:00",
+      "last_success": "2026-12-21T04:54:41.189489+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1089,8 +1089,8 @@
       "verify_ssl": true,
       "etag": "W/\"6b17faa6-4e1\"",
       "last_modified": "Tue, 08 Dec 2026 12:40:06 GMT",
-      "last_fetch": "2026-12-20T23:14:41.855021+00:00",
-      "last_success": "2026-12-20T23:14:42.262347+00:00",
+      "last_fetch": "2026-12-21T04:54:41.120467+00:00",
+      "last_success": "2026-12-21T04:54:41.479641+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1121,10 +1121,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.869604+00:00",
-      "last_success": "2026-12-20T19:52:42.917025+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:41.122951+00:00",
+      "last_success": "2026-12-21T04:54:42.573147+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "1a746cd45af0",
@@ -1217,8 +1217,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.892710+00:00",
-      "last_success": "2026-12-20T23:14:42.697667+00:00",
+      "last_fetch": "2026-12-21T04:54:41.124649+00:00",
+      "last_success": "2026-12-21T04:54:42.065709+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1233,10 +1233,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:41.965138+00:00",
-      "last_success": "2026-12-20T19:52:43.060999+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:41.156057+00:00",
+      "last_success": "2026-12-21T04:54:42.676586+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "07d2848af2ec",
@@ -1263,10 +1263,10 @@
       "source_type": "rss",
       "active": true,
       "verify_ssl": true,
-      "etag": "W/\"51f292bb33eacb46547b4b86e72d9521\"",
-      "last_modified": "Thu, 10 Dec 2026 03:11:20 GMT",
-      "last_fetch": "2026-12-20T23:14:42.101036+00:00",
-      "last_success": "2026-12-20T23:14:43.739455+00:00",
+      "etag": "W/\"62b657fd0d88b1f0771bbce1b42b4a32\"",
+      "last_modified": "Mon, 21 Dec 2026 01:19:15 GMT",
+      "last_fetch": "2026-12-21T04:54:41.184465+00:00",
+      "last_success": "2026-12-21T04:54:43.168269+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1281,8 +1281,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.120199+00:00",
-      "last_success": "2026-12-20T23:14:42.860713+00:00",
+      "last_fetch": "2026-12-21T04:54:41.189600+00:00",
+      "last_success": "2026-12-21T04:54:42.156723+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1297,10 +1297,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.129011+00:00",
-      "last_success": "2026-12-20T19:52:42.439370+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:41.480001+00:00",
+      "last_success": "2026-12-21T04:54:42.574026+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "6633cea7dd34",
@@ -1313,8 +1313,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Mon, 14 Dec 2026 06:15:40 GMT",
-      "last_fetch": "2026-12-20T23:14:42.263319+00:00",
-      "last_success": "2026-12-20T23:14:42.394592+00:00",
+      "last_fetch": "2026-12-21T04:54:41.806734+00:00",
+      "last_success": "2026-12-21T04:54:42.031087+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1329,8 +1329,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": "Thu, 1 Jan 1970 00:00:00 GMT",
-      "last_fetch": "2026-12-20T23:14:42.330506+00:00",
-      "last_success": "2026-12-20T23:14:42.622215+00:00",
+      "last_fetch": "2026-12-21T04:54:41.968675+00:00",
+      "last_success": "2026-12-21T04:54:42.482548+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1345,8 +1345,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.394791+00:00",
-      "last_success": "2026-12-20T23:14:43.060032+00:00",
+      "last_fetch": "2026-12-21T04:54:42.031420+00:00",
+      "last_success": "2026-12-21T04:54:42.705458+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1393,8 +1393,8 @@
       "verify_ssl": true,
       "etag": "W/\"449616bb934f9441b2e5fb762ba1361652316c226f50e781d72057a661406a00\"",
       "last_modified": "Sat, 19 Dec 2026 12:05:26 GMT",
-      "last_fetch": "2026-12-20T23:14:42.488701+00:00",
-      "last_success": "2026-12-20T23:14:42.630568+00:00",
+      "last_fetch": "2026-12-21T04:54:42.061505+00:00",
+      "last_success": "2026-12-21T04:54:42.173357+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1425,8 +1425,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.508615+00:00",
-      "last_success": "2026-12-20T23:14:43.369792+00:00",
+      "last_fetch": "2026-12-21T04:54:42.066420+00:00",
+      "last_success": "2026-12-21T04:54:43.035947+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1473,10 +1473,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.520406+00:00",
-      "last_success": "2026-12-20T19:52:44.038998+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:42.178573+00:00",
+      "last_success": "2026-12-21T04:54:43.955930+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "01b83c1a022a",
@@ -1505,8 +1505,8 @@
       "verify_ssl": true,
       "etag": "W/\"df91b4ad349281004e90c2bd8d314eb045bc6033fc6c0b62bd56f8a7b51cb4e1\"",
       "last_modified": "Mon, 16 Sep 2024 04:59:20 GMT",
-      "last_fetch": "2026-12-20T23:14:42.622696+00:00",
-      "last_success": "2026-12-20T23:14:42.813666+00:00",
+      "last_fetch": "2026-12-21T04:54:42.185913+00:00",
+      "last_success": "2026-12-21T04:54:42.440171+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1521,8 +1521,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.630649+00:00",
-      "last_success": "2026-12-20T23:14:43.478401+00:00",
+      "last_fetch": "2026-12-21T04:54:42.321852+00:00",
+      "last_success": "2026-12-21T04:54:43.137026+00:00",
       "error_count": 0,
       "last_error": null,
       "last_items_count": 219,
@@ -1539,8 +1539,8 @@
       "verify_ssl": true,
       "etag": "W/\"41c911824322aa05a94d85de79ee1647\"",
       "last_modified": "Wed, 16 Dec 2026 10:19:39 GMT",
-      "last_fetch": "2026-12-20T23:14:42.697942+00:00",
-      "last_success": "2026-12-20T23:14:43.472101+00:00",
+      "last_fetch": "2026-12-21T04:54:42.440317+00:00",
+      "last_success": "2026-12-21T04:54:43.262264+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1555,8 +1555,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.755177+00:00",
-      "last_success": "2026-12-20T23:14:43.295883+00:00",
+      "last_fetch": "2026-12-21T04:54:42.488540+00:00",
+      "last_success": "2026-12-21T04:54:43.213084+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1587,10 +1587,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.813746+00:00",
-      "last_success": "2026-12-20T19:52:44.234318+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:42.577902+00:00",
+      "last_success": "2026-12-21T04:54:44.083236+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "23d2a39bef5a",
@@ -1619,8 +1619,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.863514+00:00",
-      "last_success": "2026-12-20T23:14:43.075857+00:00",
+      "last_fetch": "2026-12-21T04:54:42.580006+00:00",
+      "last_success": "2026-12-21T04:54:42.867652+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1667,8 +1667,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.883968+00:00",
-      "last_success": "2026-12-20T23:14:44.183466+00:00",
+      "last_fetch": "2026-12-21T04:54:42.678947+00:00",
+      "last_success": "2026-12-21T04:54:44.337877+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1683,8 +1683,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:42.988265+00:00",
-      "last_success": "2026-12-20T23:14:43.701124+00:00",
+      "last_fetch": "2026-12-21T04:54:42.707389+00:00",
+      "last_success": "2026-12-21T04:54:43.695139+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1731,8 +1731,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:43.061471+00:00",
-      "last_success": "2026-12-20T23:14:44.523831+00:00",
+      "last_fetch": "2026-12-21T04:54:42.868603+00:00",
+      "last_success": "2026-12-21T04:54:44.611642+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1747,10 +1747,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:43.076602+00:00",
-      "last_success": "2026-12-20T19:52:43.926967+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:43.036341+00:00",
+      "last_success": "2026-12-21T04:54:43.853895+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "05346fda1ff2",
@@ -1763,10 +1763,10 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:43.294988+00:00",
-      "last_success": "2026-12-20T19:52:44.336683+00:00",
-      "error_count": 1,
-      "last_error": "HTTP 403"
+      "last_fetch": "2026-12-21T04:54:43.076205+00:00",
+      "last_success": "2026-12-21T04:54:44.514900+00:00",
+      "error_count": 0,
+      "last_error": null
     },
     {
       "id": "06007c0f457a",
@@ -1779,8 +1779,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:43.296107+00:00",
-      "last_success": "2026-12-20T23:14:43.863418+00:00",
+      "last_fetch": "2026-12-21T04:54:43.139849+00:00",
+      "last_success": "2026-12-21T04:54:43.894238+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1795,8 +1795,8 @@
       "verify_ssl": true,
       "etag": null,
       "last_modified": null,
-      "last_fetch": "2026-12-20T23:14:43.370035+00:00",
-      "last_success": "2026-12-20T23:14:43.604175+00:00",
+      "last_fetch": "2026-12-21T04:54:43.170133+00:00",
+      "last_success": "2026-12-21T04:54:43.419920+00:00",
       "error_count": 0,
       "last_error": null
     },
@@ -1811,8 +1811,8 @@
       "verify_ssl": true,
       "etag": "W/\"cf1a0662e106133351ba909875fe00f8\"",
       "last_modified": "Sun, 20 Dec 2026 07:46:48 GMT",
-      "last_fetch": "2026-12-20T23:14:43.472776+00:00",
-      "last_success": "2026-12-20T23:14:44.786483+00:00",
+      "last_fetch": "2026-12-21T04:54:43.213650+00:00",
+      "last_success": "2026-12-21T04:54:44.492983+00:00",
       "error_count": 0,
       "last_error": null
     }
